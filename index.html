@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="Country" content="width=device-width, initial-scale=1.0">
+  <title>Country</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="eneter">
+      <h1>Where in the World?</h1>
+      <button class="btn"><i class="fa-regular fa-moon"></i> Dark Mode</button>
+    </div>
+    <div class="hero">
+      <form class="form">
+        <ion-icon name="search-outline"></ion-icon>
+        <input class="input" type="text" placeholder="Search for a country...">
+      </form>
+      <select id="regionSelect">
+  <option value="all">Filter by Region</option>
+  <option value="africa">Africa</option>
+  <option value="americas">Americas</option>
+  <option value="asia">Asia</option>
+  <option value="europe">Europe</option>
+  <option value="oceania">Oceania</option>
+</select>
+    </div>
+    <div class="cards">
+    </div>
+    <div class="modal_overlay" id="modalOverlay">
+      <div class="modal-card">
+        <div class="modal-img">
+          <img src="" alt="" id="modalFlag">
+        </div>
+        <div class="modal-info">
+          <h2 id="modalName">Name</h2>
+          <p id="modalRegion"></p>
+          <p id="modalSubRegion"></p>
+          <p id="modalPop"></p>
+          <button id="closeBtn">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
